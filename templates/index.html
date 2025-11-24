@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gemini Chatbot with RAG</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div>
+                <h1>🤖 Gemini Chatbot with RAG</h1>
+                <p>Ask anything with vector search!</p>
+            </div>
+            <button class="settings-btn" onclick="toggleSettings()">⚙️</button>
+        </header>
+        
+        <div class="settings-panel" id="settingsPanel" style="display: none;">
+            <div class="settings-content">
+                <h3>Settings</h3>
+                <label>
+                    <input type="checkbox" id="ragToggle" checked> Enable RAG (Vector Search)
+                </label>
+                <hr>
+                <h4>Add to Knowledge Base</h4>
+                <textarea 
+                    id="documentInput" 
+                    placeholder="Enter a document to add to the knowledge base..." 
+                    rows="4"
+                ></textarea>
+                <button onclick="addDocument()" class="add-doc-btn">Add Document</button>
+                <hr>
+                <h4>Upload File (PDF or DOCX)</h4>
+                <input 
+                    type="file" 
+                    id="fileInput" 
+                    accept=".pdf,.docx" 
+                    class="file-input"
+                >
+                <button onclick="uploadFile()" class="add-doc-btn">Upload File</button>
+                <button onclick="toggleSettings()" class="close-btn">Close</button>
+            </div>
+        </div>
+        
+        <div class="chat-box" id="chatBox">
+            <div class="message bot-message">
+                <p>Hi! I'm Gemini. Ask me anything and I'll search my knowledge base for answers!</p>
+            </div>
+        </div>
+        
+        <div class="input-area">
+            <form id="chatForm">
+                <input 
+                    type="text" 
+                    id="messageInput" 
+                    placeholder="Type your question..." 
+                    autocomplete="off"
+                    required
+                >
+                <button type="submit">Send</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
