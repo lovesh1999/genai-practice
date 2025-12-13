@@ -1,0 +1,4 @@
+[build]
+  base = "food-website"
+  publish = "."
+  command = "echo 'Static site deployment'"
