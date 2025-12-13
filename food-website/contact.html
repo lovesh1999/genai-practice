@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Gourmet Eats</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header id="main-header">
+        <nav class="container">
+            <div class="logo">GOURMET<span class="highlight">EATS</span></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="about.html">Story</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+                <li class="icon-btn" id="theme-toggle">🌙</li>
+                <li class="icon-btn" id="cart-btn">🛒 <span id="cart-count">0</span></li>
+                <li><a href="contact.html#reservation" class="btn-primary">Book Table</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Cart Sidebar -->
+    <div id="cart-sidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <span id="close-cart">&times;</span>
+        </div>
+        <div id="cart-items" class="cart-items">
+            <p class="empty-cart-msg">Your cart is empty.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="total-price">Total: $<span id="cart-total">0</span></div>
+            <button class="btn-primary" onclick="alert('Checkout feature coming soon!')">Checkout</button>
+        </div>
+    </div>
+
+    <main>
+        <!-- Reservation Section -->
+        <section id="reservation" class="section">
+            <div class="container reservation-container">
+                <div class="section-header">
+                    <h2>Book a <span class="text-gradient">Table</span></h2>
+                    <p>Reserve your spot for an unforgettable evening.</p>
+                </div>
+                <form class="reservation-form" onsubmit="handleReservation(event)">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Email Address" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="date" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="time" required>
+                    </div>
+                    <div class="form-group">
+                        <select>
+                            <option value="2">2 Guests</option>
+                            <option value="4">4 Guests</option>
+                            <option value="6">6 Guests</option>
+                            <option value="8+">8+ Guests</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn-primary full-width">Confirm Reservation</button>
+                </form>
+            </div>
+        </section>
+
+        <section class="section" style="padding-top: 0;">
+            <div class="container" style="text-align: center;">
+                <div class="section-header">
+                    <h2>Get in <span class="text-gradient">Touch</span></h2>
+                </div>
+                <div style="display: flex; justify-content: center; gap: 50px; flex-wrap: wrap;">
+                    <div>
+                        <h3>Address</h3>
+                        <p style="color: var(--text-muted);">123 Flavor Street<br>Culinary City, CC 90210</p>
+                    </div>
+                    <div>
+                        <h3>Contact</h3>
+                        <p style="color: var(--text-muted);">hello@gourmeteats.com<br>+1 (555) 123-4567</p>
+                    </div>
+                    <div>
+                        <h3>Hours</h3>
+                        <p style="color: var(--text-muted);">Mon-Sun: 11am - 11pm</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <div class="logo">GOURMET<span class="highlight">EATS</span></div>
+                <p>Elevating your dining experience, one meal at a time.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="about.html">Story</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <p>123 Flavor Street<br>Culinary City, CC 90210</p>
+                <p>hello@gourmeteats.com</p>
+            </div>
+            <div class="footer-col">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="#">IG</a>
+                    <a href="#">TW</a>
+                    <a href="#">FB</a>
+                </div>
+            </div>
+        </div>
+        <div class="bottom-bar">
+            <p>&copy; 2025 Gourmet Eats. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

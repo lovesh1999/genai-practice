@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Gourmet Eats</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header id="main-header">
+        <nav class="container">
+            <div class="logo">GOURMET<span class="highlight">EATS</span></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="about.html" class="active">Story</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li class="icon-btn" id="theme-toggle">🌙</li>
+                <li class="icon-btn" id="cart-btn">🛒 <span id="cart-count">0</span></li>
+                <li><a href="contact.html#reservation" class="btn-primary">Book Table</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Cart Sidebar -->
+    <div id="cart-sidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <span id="close-cart">&times;</span>
+        </div>
+        <div id="cart-items" class="cart-items">
+            <p class="empty-cart-msg">Your cart is empty.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="total-price">Total: $<span id="cart-total">0</span></div>
+            <button class="btn-primary" onclick="alert('Checkout feature coming soon!')">Checkout</button>
+        </div>
+    </div>
+
+    <main>
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Our <span class="text-gradient">Story</span></h2>
+                    <p>Where passion meets the plate.</p>
+                </div>
+                <div style="max-width: 800px; margin: 0 auto; text-align: center; color: var(--text-muted);">
+                    <p style="margin-bottom: 20px;">Founded in 2025, Gourmet Eats began with a simple mission: to bring
+                        world-class dining to your doorstep. Our chefs use only the finest locally-sourced ingredients
+                        to craft dishes that are as beautiful as they are delicious.</p>
+                    <p>We believe that food is an experience, not just a meal. Join us on a culinary journey that
+                        tantalizes your taste buds and warms your soul.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviews Section -->
+        <section id="reviews" class="section bg-card-alt">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Guest <span class="text-gradient">Love</span></h2>
+                </div>
+                <div class="reviews-grid">
+                    <div class="review-card">
+                        <p>"The best risotto I've ever had. Absolutely stunning presentation."</p>
+                        <h4>- Sarah Jenkins</h4>
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                    </div>
+                    <div class="review-card">
+                        <p>"Incredible atmosphere and the Wagyu burger is to die for!"</p>
+                        <h4>- Michael Chen</h4>
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                    </div>
+                    <div class="review-card">
+                        <p>"Perfect spot for a romantic dinner. Service was impeccable."</p>
+                        <h4>- Emma Wilson</h4>
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <div class="logo">GOURMET<span class="highlight">EATS</span></div>
+                <p>Elevating your dining experience, one meal at a time.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="about.html">Story</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <p>123 Flavor Street<br>Culinary City, CC 90210</p>
+                <p>hello@gourmeteats.com</p>
+            </div>
+            <div class="footer-col">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="#">IG</a>
+                    <a href="#">TW</a>
+                    <a href="#">FB</a>
+                </div>
+            </div>
+        </div>
+        <div class="bottom-bar">
+            <p>&copy; 2025 Gourmet Eats. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
